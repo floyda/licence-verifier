@@ -1,5 +1,7 @@
 # licence-verifier
 
+> The program in this repository was written by an airlock worker, a model in a sandbox, from [the specification](https://github.com/floyda/licence-spec), and passed tests the worker never saw before a person reviewed and merged it as a pull request. The only commits made by hand set up the empty skeleton and added this note. It is part of the worked example for [airlock](https://github.com/floyda/airlock), a software factory on one Mac in which a model codes each ticket in a sandbox and tests it never sees decide whether the work passes. The record of how it was built, with every run and figure, is in [airlock-lab](https://github.com/floyda/airlock-lab).
+
 The program on the device that verifies a licence file offline, using public keys it already holds, before it reads anything inside it.
 The contract it meets is the licence specification, kept in the `licence-spec` repository and not here.
 The code is written by airlock workers from tickets, each reviewed and merged by a person.
