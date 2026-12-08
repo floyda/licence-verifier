@@ -68,9 +68,9 @@ class T(unittest.TestCase):
             return json.load(f)["last_seen"]
 
     def test_active(self):
-        j = self.reason(licence(base()))
+        j = self.reason(licence(base()), now="120")
         self.assertEqual(j, {"valid": True, "reason": None, "lid": LID, "active": ["a", "b"]})
-        self.assertEqual(self.reason(licence(base()), now="120")["active"], ["a", "b"])
+        self.assertEqual(self.reason(licence(base()), now="149")["active"], ["a", "b"])
         self.assertEqual(self.reason(licence(base()), now="150")["active"], ["a"])
         self.assertEqual(self.reason(licence(base()), now="199")["active"], ["a"])
 
